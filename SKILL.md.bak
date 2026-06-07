@@ -1,10 +1,6 @@
----
+﻿---
 name: dbs-deconstruct
-description: |
-  dontbesilent 概念拆解。用维特根斯坦 + 奥派经济学的方法，把模糊的商业概念拆到原子级别。
-  触发方式：/dbs-deconstruct、/拆概念、「帮我拆解这个概念」「这个词到底什么意思」
-  Concept deconstruction using Wittgenstein + Austrian economics framework.
-  Trigger: /dbs-deconstruct, "deconstruct this concept", "what does this really mean"
+description: "概念解剖skill。逐层拆解术语到底层机制。触发: /dbs-deconstruct、拆概念、什么意思、到底是什么。不用于: 整本书拆解(用ljg-book)。"
 ---
 
 # dbs-deconstruct：概念拆解
